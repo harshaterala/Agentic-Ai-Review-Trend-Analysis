@@ -1,268 +1,303 @@
-# App Store Review Trend Analysis - Agentic AI System
+# Agentic AI App Review Trend Analysis
 
-A production-ready Agentic AI pipeline for analyzing Google Play Store review trends using multi-agent architecture with semantic topic consolidation.
+An **agentic, multi-stage AI system** that analyzes Google Play Store reviews to surface **emerging user issues and feature requests** using semantic reasoning instead of traditional topic modeling.
 
-## Overview
+Built as a modular, production-style pipeline with explicit agents, persistent memory, and fallback logic.
 
-This system processes daily Google Play Store reviews (batch-wise) starting from June 1st, 2024 till a target date T, and produces a 30-day rolling trend analysis report. It uses an agentic AI architecture with specialized agents for each processing stage, avoiding traditional topic modeling approaches (LDA, BERTopic, etc.) in favor of LLM-based reasoning and semantic similarity.
+---
 
-## Key Features
+## What This Project Does
 
-- **Agentic AI Architecture**: Multi-agent system with specialized responsibilities
-- **Semantic Topic Consolidation**: Uses embeddings and cosine similarity to merge similar topics
-- **High Recall Topic Extraction**: LLM-based extraction prioritizes recall over precision
-- **Persistent Topic Memory**: Ontology-based storage maintains canonical topics across runs
-- **30-Day Rolling Trend Analysis**: Daily frequency tracking for identified topics
-- **Multiple Output Formats**: CSV, Markdown, and JSON reports
+Given a Google Play Store app and a target date, the system:
+
+* Collects app reviews over a rolling 30-day window
+* Extracts granular issues and feature requests
+* Consolidates semantically similar feedback into canonical topics
+* Tracks daily topic frequency trends
+* Generates structured reports for analysis
+
+The system avoids LDA, BERTopic, or clustering-based topic models and instead uses **LLM-guided extraction + semantic similarity** for higher recall and clearer insights.
+
+---
+
+## Why This Is Different
+
+Here’s the core idea:
+
+Instead of forcing reviews into statistical topics, this system treats **each review as a signal**, then **reasons over meaning** to decide whether two statements describe the same underlying issue.
+
+Example:
+
+* “Delivery guy was rude”
+* “Delivery partner behaved badly”
+* “Delivery person was impolite”
+
+All become:
+
+> **Delivery partner rude**
+
+This is handled through:
+
+* High-recall extraction
+* Semantic similarity
+* Persistent topic memory across runs
+
+---
 
 ## System Architecture
 
-### Agents
+The pipeline is implemented as a **true agentic workflow**, where each agent has a single responsibility.
 
-1. **Review Ingestion Agent** (`agents/ingestion_agent.py`)
-   - Scrapes Google Play Store reviews
-   - Filters by date range
-   - Saves raw data for processing
+### Agents Overview
 
-2. **Preprocessing Agent** (`agents/preprocessing_agent.py`)
-   - Cleans text (removes spam, emojis, URLs)
-   - Detects language
-   - Segments sentences
-   - Removes duplicates
+#### 1. Review Ingestion Agent
 
-3. **Topic Discovery Agent** (`agents/topic_discovery_agent.py`)
-   - Extracts granular issues and feature requests
-   - Uses LLM (GPT-4o-mini) for high-recall extraction
-   - Categorizes as "issue" or "request"
-   - Includes fallback keyword-based extraction for demo
+`agents/ingestion_agent.py`
 
-4. **Topic Canonicalization Agent** (`agents/topic_canonicalization_agent.py`)
-   - Maps similar statements to canonical topics
-   - Uses semantic embeddings (text-embedding-3-small) for similarity
-   - Threshold-based merging (default: 0.75 cosine similarity)
-   - Creates new topics if no match exists
-   - Generates canonical names using LLM
+* Ingests Google Play Store reviews (mocked for demo)
+* Filters by date range
+* Stores raw review data
 
-5. **Topic Memory / Ontology Store** (`ontology/topic_memory.py`)
-   - Persistent JSON storage of canonical topics
-   - Stores alternate phrasings and merge history
-   - Maintains embeddings for similarity matching
+---
 
-6. **Trend Aggregation Agent** (`agents/trend_aggregation_agent.py`)
-   - Counts daily topic frequencies
-   - Maintains 30-day rolling window
-   - Calculates summary statistics
+#### 2. Preprocessing Agent
 
-7. **Report Generator Agent** (`agents/report_generator_agent.py`)
-   - Generates CSV, Markdown, and JSON reports
-   - Includes summary statistics
-   - Stores reports in `/output/` folder
+`agents/preprocessing_agent.py`
 
-## Installation
+* Cleans review text
+* Removes noise (URLs, emojis, duplicates)
+* Performs basic language detection
+* Splits reviews into analyzable units
 
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
-   cd pulsegen.io
-   ```
+---
 
-2. **Create a virtual environment**:
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
+#### 3. Topic Discovery Agent
 
-3. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+`agents/topic_discovery_agent.py`
 
-4. **Set up OpenAI API key** (optional, for LLM-based extraction):
-   ```bash
-   export OPENAI_API_KEY="your-api-key-here"
-   # On Windows:
-   $env:OPENAI_API_KEY="your-api-key-here"
-   ```
-   
-   Note: The system includes fallback methods that work without API keys for demonstration purposes.
+* Extracts granular issues and feature requests
+* Designed for **high recall**
+* Uses LLM-based reasoning when available
+* Falls back to keyword-based extraction if no API key is present
 
-## Usage
+Each extracted item is classified as:
 
-### Basic Usage
+* `issue`
+* `feature_request`
 
-```bash
-python main.py --app-url com.swiggy.android --target-date 2024-06-30
-```
+---
 
-### Command Line Arguments
+#### 4. Topic Canonicalization Agent
 
-- `--app-url`: Google Play Store app URL or app ID (default: `com.swiggy.android`)
-- `--target-date`: Target date T in YYYY-MM-DD format (default: today)
-- `--start-date`: Start date for review ingestion (default: `2024-06-01`)
-- `--ontology-path`: Path to topic memory file (default: `ontology/topic_memory.json`)
-- `--output-dir`: Output directory for reports (default: `output`)
+`agents/topic_canonicalization_agent.py`
 
-### Examples
+* Maps extracted statements to canonical topics
+* Uses embeddings + cosine similarity
+* Merges topics above a similarity threshold (default: 0.75)
+* Creates new canonical topics when no match exists
+* Generates concise, human-readable topic names
 
-**Analyze Swiggy reviews up to June 30, 2024**:
-```bash
-python main.py --app-url com.swiggy.android --target-date 2024-06-30
-```
+This agent is the core intelligence layer of the system.
 
-**Analyze Zomato reviews**:
-```bash
-python main.py --app-url com.application.zomato --target-date 2024-06-30
-```
+---
 
-**Custom date range**:
-```bash
-python main.py --start-date 2024-06-01 --target-date 2024-06-30
-```
+#### 5. Topic Memory (Ontology Store)
 
-## Output Format
+`ontology/topic_memory.py`
 
-The system generates trend reports in multiple formats:
+* Persistent JSON-based topic memory
+* Stores:
 
-### CSV Format (`trend_report_YYYYMMDD.csv`)
-- Columns: Topic, Date1, Date2, ..., Date30
-- Rows: Each canonical topic with daily frequencies
+  * Canonical topic names
+  * Alternate phrasings
+  * Merge history
+  * Embeddings
+* Enables consistency across multiple runs
 
-### Markdown Format (`trend_report_YYYYMMDD.md`)
-- Summary statistics table
-- Daily topic frequency trends table
-- Human-readable format
+---
 
-### JSON Format (`trend_report_YYYYMMDD.json`)
-- Structured data with metadata
-- Includes summary statistics
-- Machine-readable format
+#### 6. Trend Aggregation Agent
 
-### Example Output
+`agents/trend_aggregation_agent.py`
 
-```
-Topic                          | Jun 1 | Jun 2 | Jun 3 | ... | Jun 30
-Delivery partner rude         | 12    | 8     | 15    | ... | 23
-Food stale                    | 5     | 7     | 3     | ... | 11
-Maps not working properly     | 2     | 4     | 7     | ... | 5
-Instamart should be open all night | 1 | 0    | 3     | ... | 4
-Bring back 10 minute bolt delivery | 0 | 2    | 1     | ... | 6
-```
+* Tracks daily topic frequency
+* Maintains a rolling 30-day window
+* Produces trend-ready data
 
-## Architecture Details
+---
 
-### Topic Consolidation Problem
+#### 7. Report Generator Agent
 
-The system solves the topic consolidation challenge where semantically similar statements must map to the same canonical topic:
+`agents/report_generator_agent.py`
 
-- "Delivery guy was rude" → "Delivery partner rude"
-- "Delivery partner behaved badly" → "Delivery partner rude"
-- "Delivery person was impolite" → "Delivery partner rude"
+* Generates reports in:
 
-**Solution**:
-1. Generate embeddings for each extracted statement
-2. Compare against existing canonical topic embeddings
-3. Merge if cosine similarity ≥ threshold (0.75)
-4. Create new canonical topic if no match found
-5. Store alternate phrasings in topic memory
+  * CSV
+  * Markdown
+  * JSON
+* Designed for product, analytics, or research use
 
-### Topic Memory Structure
-
-Each canonical topic stores:
-- `topic_id`: Unique identifier
-- `canonical_name`: Standard name (e.g., "Delivery partner rude")
-- `alternate_phrasings`: List of merged phrasings
-- `creation_date`: When topic was first created
-- `merge_history`: Log of all merges
-- `embedding`: Vector representation for similarity matching
+---
 
 ## Project Structure
 
 ```
-pulsegen.io/
+Agentic-AI-Review-Trend-Analysis/
 │
 ├── agents/
-│   ├── __init__.py
 │   ├── ingestion_agent.py
 │   ├── preprocessing_agent.py
 │   ├── topic_discovery_agent.py
 │   ├── topic_canonicalization_agent.py
 │   ├── trend_aggregation_agent.py
-│   └── report_generator_agent.py
+│   ├── report_generator_agent.py
+│   └── __init__.py
 │
 ├── ontology/
-│   ├── __init__.py
-│   └── topic_memory.py
+│   ├── topic_memory.py
+│   └── __init__.py
 │
 ├── data/
-│   ├── raw/          # Raw review data (JSON files)
-│   └── processed/    # Processed reviews
+│   ├── raw/
+│   └── processed/
 │
-├── output/           # Generated trend reports
+├── output/
 │
-├── demo/             # Demo scripts
-│
-├── main.py           # Main orchestration script
-├── requirements.txt  # Python dependencies
-└── README.md         # This file
+├── main.py
+├── requirements.txt
+└── README.md
 ```
 
-## Development Notes
+---
 
-### Mock Data Mode
+## Installation
 
-The current implementation uses mock review data for demonstration. To use real Google Play Store data:
+```bash
+git clone <your-repo-url>
+cd Agentic-AI-Review-Trend-Analysis
+```
 
-1. Install `google-play-scraper`:
-   ```bash
-   pip install google-play-scraper
-   ```
+Create a virtual environment:
 
-2. Update `agents/ingestion_agent.py`:
-   - Uncomment the scraping code in `fetch_reviews_for_date()`
-   - Replace `_get_mock_reviews()` with actual API calls
+```bash
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
+```
 
-### API Integration
+Install dependencies:
 
-The system is designed to work with or without OpenAI API:
+```bash
+pip install -r requirements.txt
+```
 
-- **With API**: Uses GPT-4o-mini for topic extraction and canonical name generation, text-embedding-3-small for embeddings
-- **Without API**: Falls back to keyword-based extraction and simple text matching
+---
 
-### Customization
+## LLM Support (Optional)
 
-- **Similarity Threshold**: Adjust `similarity_threshold` in `TopicCanonicalizationAgent` (default: 0.75)
-- **Window Size**: Change `window_days` in `TrendAggregationAgent` (default: 30)
-- **Extraction Model**: Modify `model` parameter in `TopicDiscoveryAgent` (default: "gpt-4o-mini")
-- **Embedding Model**: Change `embedding_model` in `TopicCanonicalizationAgent` (default: "text-embedding-3-small")
+The system is **LLM-optional by design**.
 
-## Evaluation Goals
+### Supported Modes
 
-- ✅ **High Recall**: System prioritizes finding all relevant topics over precision
-- ✅ **Minimal Fragmentation**: Semantic similarity prevents duplicate topics
-- ✅ **Clear Trends**: 30-day rolling window shows emerging patterns
-- ✅ **Product Manager Friendly**: Clear, actionable topic names and trends
+* **With LLM API (Gemini / OpenAI)**
+
+  * Used for topic extraction and canonical naming
+  * Improves semantic quality
+
+* **Without API key**
+
+  * Falls back to deterministic logic
+  * System still runs end-to-end
+
+### Environment Variable Example
+
+```bash
+export GEMINI_API_KEY="your_api_key_here"
+```
+
+(Windows PowerShell)
+
+```powershell
+$env:GEMINI_API_KEY="your_api_key_here"
+```
+
+---
+
+## Usage
+
+Basic run:
+
+```bash
+python main.py --app-url com.swiggy.android --target-date 2024-06-30
+```
+
+### Arguments
+
+* `--app-url` : Google Play app ID
+* `--start-date` : Start date (default: 2024-06-01)
+* `--target-date` : End date for analysis
+* `--ontology-path` : Topic memory file
+* `--output-dir` : Output directory
+
+---
+
+## Output
+
+### CSV
+
+Daily topic frequencies across the 30-day window.
+
+### Markdown
+
+Human-readable summary with trends.
+
+### JSON
+
+Structured, machine-readable report.
+
+Example:
+
+```
+Delivery partner rude
+Food quality issues
+Maps not working
+Late delivery at night
+Bring back 10-minute delivery
+```
+
+---
+
+## Design Goals
+
+* High recall over perfect precision
+* Minimal topic fragmentation
+* Persistent learning across runs
+* Clear, actionable outputs
+* Clean agent boundaries
+
+---
 
 ## Limitations
 
-1. **Mock Data**: Current implementation uses mock reviews for demonstration
-2. **API Dependency**: Best results require OpenAI API access (has fallbacks)
-3. **Language**: Primarily designed for English reviews (language detection included)
-4. **Rate Limits**: Production use may require API rate limiting and caching
+* Uses mock review data for demo purposes
+* Best results require LLM access
+* English-focused (extensible to other languages)
+* No visualization layer yet
 
-## Future Enhancements
+---
 
-- [ ] Integration with real Google Play Store scraper
-- [ ] Multi-language support with translation
-- [ ] Advanced caching and rate limiting
-- [ ] Visualization dashboard
-- [ ] Topic sentiment analysis
-- [ ] Automatic alerting for trending issues
+## Future Improvements
 
-## License
+* Real Google Play scraping integration
+* Multi-language support
+* Sentiment-aware trends
+* Dashboard visualization
+* Alerting for spike detection
 
-[Add your license here]
+---
 
-## Contributors
+## Author
 
-[Add contributors here]
+Built and structured by **T Harshavardhan**
+Final-year BTech (CSE – AI & ML)
 
+---
