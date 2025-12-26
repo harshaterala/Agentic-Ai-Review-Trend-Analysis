@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-21T00:00:00",
+    "review_id": "mock_20240621_1"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-21T00:00:00",
+    "review_id": "mock_20240621_2"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-21T00:00:00",
+    "review_id": "mock_20240621_3"
+  },
+  {
+    "text": "App map not working",
+    "rating": 2,
+    "date": "2024-06-21T00:00:00",
+    "review_id": "mock_20240621_4"
+  },
+  {
+    "text": "Payment failed error",
+    "rating": 2,
+    "date": "2024-06-21T00:00:00",
+    "review_id": "mock_20240621_5"
+  }
+]

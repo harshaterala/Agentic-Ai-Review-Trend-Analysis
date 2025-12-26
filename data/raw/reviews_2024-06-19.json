@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Payment failed error",
+    "rating": 2,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_1"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_2"
+  },
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_3"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_4"
+  },
+  {
+    "text": "Maps feature broken",
+    "rating": 2,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_5"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_6"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-19T00:00:00",
+    "review_id": "mock_20240619_7"
+  }
+]

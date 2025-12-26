@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_1"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_2"
+  },
+  {
+    "text": "Payment gateway not working",
+    "rating": 3,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_3"
+  },
+  {
+    "text": "App keeps crashing",
+    "rating": 1,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_4"
+  },
+  {
+    "text": "Please keep Instamart open 24 hours",
+    "rating": 5,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_5"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_6"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_7"
+  },
+  {
+    "text": "We want instant 10 minute delivery back",
+    "rating": 4,
+    "date": "2024-06-09T00:00:00",
+    "review_id": "mock_20240609_8"
+  }
+]

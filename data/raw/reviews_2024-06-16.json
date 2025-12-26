@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-16T00:00:00",
+    "review_id": "mock_20240616_1"
+  },
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-16T00:00:00",
+    "review_id": "mock_20240616_2"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-16T00:00:00",
+    "review_id": "mock_20240616_3"
+  },
+  {
+    "text": "Maps feature broken",
+    "rating": 2,
+    "date": "2024-06-16T00:00:00",
+    "review_id": "mock_20240616_4"
+  },
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-16T00:00:00",
+    "review_id": "mock_20240616_5"
+  }
+]

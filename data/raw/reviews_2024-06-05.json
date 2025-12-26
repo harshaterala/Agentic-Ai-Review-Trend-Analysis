@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Maps not working properly, delivery delayed",
+    "rating": 3,
+    "date": "2024-06-05T00:00:00",
+    "review_id": "mock_20240605_1"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-05T00:00:00",
+    "review_id": "mock_20240605_2"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-05T00:00:00",
+    "review_id": "mock_20240605_3"
+  },
+  {
+    "text": "Open Instamart all night",
+    "rating": 4,
+    "date": "2024-06-05T00:00:00",
+    "review_id": "mock_20240605_4"
+  },
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-05T00:00:00",
+    "review_id": "mock_20240605_5"
+  },
+  {
+    "text": "Payment gateway not working",
+    "rating": 3,
+    "date": "2024-06-05T00:00:00",
+    "review_id": "mock_20240605_6"
+  }
+]

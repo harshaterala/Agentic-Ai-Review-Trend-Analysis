@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Open Instamart all night",
+    "rating": 4,
+    "date": "2024-06-11T00:00:00",
+    "review_id": "mock_20240611_1"
+  },
+  {
+    "text": "Delivery person was impolite",
+    "rating": 2,
+    "date": "2024-06-11T00:00:00",
+    "review_id": "mock_20240611_2"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-11T00:00:00",
+    "review_id": "mock_20240611_3"
+  },
+  {
+    "text": "Order was cancelled without notice",
+    "rating": 1,
+    "date": "2024-06-11T00:00:00",
+    "review_id": "mock_20240611_4"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-11T00:00:00",
+    "review_id": "mock_20240611_5"
+  }
+]

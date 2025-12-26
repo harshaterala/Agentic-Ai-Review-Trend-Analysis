@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_1"
+  },
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_2"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_3"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_4"
+  },
+  {
+    "text": "Maps not working properly, delivery delayed",
+    "rating": 3,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_5"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_6"
+  },
+  {
+    "text": "Maps feature broken",
+    "rating": 2,
+    "date": "2024-06-01T00:00:00",
+    "review_id": "mock_20240601_7"
+  }
+]

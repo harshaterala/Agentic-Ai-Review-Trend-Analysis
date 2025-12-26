@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-24T00:00:00",
+    "review_id": "mock_20240624_1"
+  },
+  {
+    "text": "Payment gateway not working",
+    "rating": 3,
+    "date": "2024-06-24T00:00:00",
+    "review_id": "mock_20240624_2"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-24T00:00:00",
+    "review_id": "mock_20240624_3"
+  },
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-24T00:00:00",
+    "review_id": "mock_20240624_4"
+  },
+  {
+    "text": "Stale food delivered",
+    "rating": 1,
+    "date": "2024-06-24T00:00:00",
+    "review_id": "mock_20240624_5"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-24T00:00:00",
+    "review_id": "mock_20240624_6"
+  }
+]

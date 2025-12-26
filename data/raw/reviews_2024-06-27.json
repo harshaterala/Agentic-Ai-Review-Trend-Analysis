@@ -1,0 +1,38 @@
+[
+  {
+    "text": "App map not working",
+    "rating": 2,
+    "date": "2024-06-27T00:00:00",
+    "review_id": "mock_20240627_1"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-27T00:00:00",
+    "review_id": "mock_20240627_2"
+  },
+  {
+    "text": "Stale food delivered",
+    "rating": 1,
+    "date": "2024-06-27T00:00:00",
+    "review_id": "mock_20240627_3"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-27T00:00:00",
+    "review_id": "mock_20240627_4"
+  },
+  {
+    "text": "Maps not working properly, delivery delayed",
+    "rating": 3,
+    "date": "2024-06-27T00:00:00",
+    "review_id": "mock_20240627_5"
+  },
+  {
+    "text": "Open Instamart all night",
+    "rating": 4,
+    "date": "2024-06-27T00:00:00",
+    "review_id": "mock_20240627_6"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Please keep Instamart open 24 hours",
+    "rating": 5,
+    "date": "2024-06-25T00:00:00",
+    "review_id": "mock_20240625_1"
+  },
+  {
+    "text": "App keeps crashing",
+    "rating": 1,
+    "date": "2024-06-25T00:00:00",
+    "review_id": "mock_20240625_2"
+  },
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-25T00:00:00",
+    "review_id": "mock_20240625_3"
+  },
+  {
+    "text": "Payment gateway not working",
+    "rating": 3,
+    "date": "2024-06-25T00:00:00",
+    "review_id": "mock_20240625_4"
+  },
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-25T00:00:00",
+    "review_id": "mock_20240625_5"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-25T00:00:00",
+    "review_id": "mock_20240625_6"
+  }
+]

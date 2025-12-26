@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Stale food delivered",
+    "rating": 1,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_1"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_2"
+  },
+  {
+    "text": "We want instant 10 minute delivery back",
+    "rating": 4,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_3"
+  },
+  {
+    "text": "Payment failed error",
+    "rating": 2,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_4"
+  },
+  {
+    "text": "Cancellation happened suddenly",
+    "rating": 2,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_5"
+  },
+  {
+    "text": "App crashed multiple times",
+    "rating": 1,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_6"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_7"
+  },
+  {
+    "text": "App map not working",
+    "rating": 2,
+    "date": "2024-06-22T00:00:00",
+    "review_id": "mock_20240622_8"
+  }
+]

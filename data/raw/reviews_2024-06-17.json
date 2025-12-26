@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_1"
+  },
+  {
+    "text": "Cancellation happened suddenly",
+    "rating": 2,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_2"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_3"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_4"
+  },
+  {
+    "text": "Delivery person was impolite",
+    "rating": 2,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_5"
+  },
+  {
+    "text": "Open Instamart all night",
+    "rating": 4,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_6"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_7"
+  },
+  {
+    "text": "App crashed multiple times",
+    "rating": 1,
+    "date": "2024-06-17T00:00:00",
+    "review_id": "mock_20240617_8"
+  }
+]

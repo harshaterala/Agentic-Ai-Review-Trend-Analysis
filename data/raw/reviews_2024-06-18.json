@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Delivery partner behaved badly",
+    "rating": 1,
+    "date": "2024-06-18T00:00:00",
+    "review_id": "mock_20240618_1"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-18T00:00:00",
+    "review_id": "mock_20240618_2"
+  },
+  {
+    "text": "Maps feature broken",
+    "rating": 2,
+    "date": "2024-06-18T00:00:00",
+    "review_id": "mock_20240618_3"
+  },
+  {
+    "text": "Please keep Instamart open 24 hours",
+    "rating": 5,
+    "date": "2024-06-18T00:00:00",
+    "review_id": "mock_20240618_4"
+  },
+  {
+    "text": "Open Instamart all night",
+    "rating": 4,
+    "date": "2024-06-18T00:00:00",
+    "review_id": "mock_20240618_5"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-18T00:00:00",
+    "review_id": "mock_20240618_6"
+  }
+]

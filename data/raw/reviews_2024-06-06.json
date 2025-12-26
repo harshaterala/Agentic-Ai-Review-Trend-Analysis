@@ -1,0 +1,38 @@
+[
+  {
+    "text": "App map not working",
+    "rating": 2,
+    "date": "2024-06-06T00:00:00",
+    "review_id": "mock_20240606_1"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-06T00:00:00",
+    "review_id": "mock_20240606_2"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-06T00:00:00",
+    "review_id": "mock_20240606_3"
+  },
+  {
+    "text": "App keeps crashing",
+    "rating": 1,
+    "date": "2024-06-06T00:00:00",
+    "review_id": "mock_20240606_4"
+  },
+  {
+    "text": "Order was cancelled without notice",
+    "rating": 1,
+    "date": "2024-06-06T00:00:00",
+    "review_id": "mock_20240606_5"
+  },
+  {
+    "text": "Please keep Instamart open 24 hours",
+    "rating": 5,
+    "date": "2024-06-06T00:00:00",
+    "review_id": "mock_20240606_6"
+  }
+]

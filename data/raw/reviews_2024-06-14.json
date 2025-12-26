@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_1"
+  },
+  {
+    "text": "Payment failed error",
+    "rating": 2,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_2"
+  },
+  {
+    "text": "Delivery partner behaved badly",
+    "rating": 1,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_3"
+  },
+  {
+    "text": "Instamart should be open all night",
+    "rating": 4,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_4"
+  },
+  {
+    "text": "Order was cancelled without notice",
+    "rating": 1,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_5"
+  },
+  {
+    "text": "Maps not working properly, delivery delayed",
+    "rating": 3,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_6"
+  },
+  {
+    "text": "Maps feature broken",
+    "rating": 2,
+    "date": "2024-06-14T00:00:00",
+    "review_id": "mock_20240614_7"
+  }
+]

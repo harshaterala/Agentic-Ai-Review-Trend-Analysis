@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_1"
+  },
+  {
+    "text": "App keeps crashing",
+    "rating": 1,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_2"
+  },
+  {
+    "text": "Payment gateway not working",
+    "rating": 3,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_3"
+  },
+  {
+    "text": "Delivery person was impolite",
+    "rating": 2,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_4"
+  },
+  {
+    "text": "App map not working",
+    "rating": 2,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_5"
+  },
+  {
+    "text": "Delivery partner behaved badly",
+    "rating": 1,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_6"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-12T00:00:00",
+    "review_id": "mock_20240612_7"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-08T00:00:00",
+    "review_id": "mock_20240608_1"
+  },
+  {
+    "text": "Delivery person was impolite",
+    "rating": 2,
+    "date": "2024-06-08T00:00:00",
+    "review_id": "mock_20240608_2"
+  },
+  {
+    "text": "Please keep Instamart open 24 hours",
+    "rating": 5,
+    "date": "2024-06-08T00:00:00",
+    "review_id": "mock_20240608_3"
+  },
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-08T00:00:00",
+    "review_id": "mock_20240608_4"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-08T00:00:00",
+    "review_id": "mock_20240608_5"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-08T00:00:00",
+    "review_id": "mock_20240608_6"
+  }
+]

@@ -11,7 +11,7 @@ from agents.topic_discovery_agent import TopicDiscoveryAgent
 from agents.topic_canonicalization_agent import TopicCanonicalizationAgent
 from agents.trend_aggregation_agent import TrendAggregationAgent
 from agents.report_generator_agent import ReportGeneratorAgent
-from ontology.topic_memory import TopicMemory
+from agents.topic_memory import TopicMemory, Topic
 
 
 def main():

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Bring back 10 minute bolt delivery",
+    "rating": 5,
+    "date": "2024-06-13T00:00:00",
+    "review_id": "mock_20240613_1"
+  },
+  {
+    "text": "Instamart should be open all night",
+    "rating": 4,
+    "date": "2024-06-13T00:00:00",
+    "review_id": "mock_20240613_2"
+  },
+  {
+    "text": "Maps not working properly, delivery delayed",
+    "rating": 3,
+    "date": "2024-06-13T00:00:00",
+    "review_id": "mock_20240613_3"
+  },
+  {
+    "text": "Open Instamart all night",
+    "rating": 4,
+    "date": "2024-06-13T00:00:00",
+    "review_id": "mock_20240613_4"
+  },
+  {
+    "text": "We want instant 10 minute delivery back",
+    "rating": 4,
+    "date": "2024-06-13T00:00:00",
+    "review_id": "mock_20240613_5"
+  },
+  {
+    "text": "Stale food delivered",
+    "rating": 1,
+    "date": "2024-06-13T00:00:00",
+    "review_id": "mock_20240613_6"
+  }
+]

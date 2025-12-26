@@ -1,0 +1,1125 @@
+{
+  "50179906-7bdc-43e8-b1ef-894568305945": {
+    "topic_id": "50179906-7bdc-43e8-b1ef-894568305945",
+    "canonical_name": "- We Want Instant 10",
+    "alternate_phrasings": [
+      "- We want instant 10 minute delivery back",
+      "Rude delivery executive",
+      "Delivery guy was rude and didn't respond properly",
+      "Stale food delivered",
+      "Payment failed error",
+      "Bring back 10 minute bolt delivery",
+      "Instamart should be open all night",
+      "- Payment gateway not working",
+      "Maps not working properly, delivery delayed",
+      "Maps feature broken",
+      "App crashed multiple times",
+      "Bring back quick delivery option",
+      "Delivery partner behaved badly",
+      "- App crashed multiple times",
+      "Open Instamart all night",
+      "Food arrived cold and stale",
+      "App map not working",
+      "We want instant 10 minute delivery back",
+      "- Payment failed error",
+      "- App map not working",
+      "Payment gateway not working",
+      "- Rude delivery executive",
+      "Please keep Instamart open 24 hours",
+      "Food was stale when it arrived",
+      "- Bring back 10 minute bolt delivery",
+      "- Stale food delivered",
+      "- Maps not working properly, delivery delayed",
+      "- Instamart should be open all night",
+      "App keeps crashing",
+      "- Bring back quick delivery option",
+      "- Maps feature broken",
+      "- Food was stale when it arrived"
+    ],
+    "creation_date": "2025-12-26T13:35:12.473124",
+    "merge_history": [
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:35:13.116991",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery guy was rude and didn't respond properly",
+        "merge_date": "2025-12-26T13:35:14.077978",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:35:15.325104",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- We want instant 10 minute delivery back",
+        "merge_date": "2025-12-26T13:35:16.871688",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment failed error",
+        "merge_date": "2025-12-26T13:35:19.762310",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:35:23.099718",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:35:24.926993",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Payment gateway not working",
+        "merge_date": "2025-12-26T13:35:26.796987",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps not working properly, delivery delayed",
+        "merge_date": "2025-12-26T13:35:28.598199",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps feature broken",
+        "merge_date": "2025-12-26T13:35:30.865856",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App crashed multiple times",
+        "merge_date": "2025-12-26T13:35:32.714722",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:35:34.602805",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:35:36.490776",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- App crashed multiple times",
+        "merge_date": "2025-12-26T13:35:38.453511",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:35:40.395601",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:35:42.775524",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App map not working",
+        "merge_date": "2025-12-26T13:35:44.596886",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "We want instant 10 minute delivery back",
+        "merge_date": "2025-12-26T13:35:46.408100",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:35:49.010772",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Payment failed error",
+        "merge_date": "2025-12-26T13:35:51.064867",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:35:53.142656",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps not working properly, delivery delayed",
+        "merge_date": "2025-12-26T13:35:54.990774",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- App map not working",
+        "merge_date": "2025-12-26T13:35:56.828666",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:35:58.613951",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:36:00.381043",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:36:02.280250",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:36:04.201284",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:36:06.015020",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App crashed multiple times",
+        "merge_date": "2025-12-26T13:36:07.867082",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:36:09.730250",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Rude delivery executive",
+        "merge_date": "2025-12-26T13:36:11.603559",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:36:13.542643",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:36:15.439714",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:36:17.255523",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:36:20.017116",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:36:22.008002",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:36:23.838071",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:36:25.640766",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:36:28.643674",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:36:30.435672",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:36:32.399388",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:36:34.193808",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:36:36.013259",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:36:38.030947",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:36:39.880332",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:36:41.727214",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:36:44.692336",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Stale food delivered",
+        "merge_date": "2025-12-26T13:36:46.521321",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:36:48.416692",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:36:50.240234",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment failed error",
+        "merge_date": "2025-12-26T13:36:52.114267",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery guy was rude and didn't respond properly",
+        "merge_date": "2025-12-26T13:36:55.374800",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:36:57.187337",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps feature broken",
+        "merge_date": "2025-12-26T13:36:58.953373",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:37:00.762273",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:37:02.693037",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Maps not working properly, delivery delayed",
+        "merge_date": "2025-12-26T13:37:05.692022",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:37:07.588261",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "We want instant 10 minute delivery back",
+        "merge_date": "2025-12-26T13:37:09.397157",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App map not working",
+        "merge_date": "2025-12-26T13:37:12.224770",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:37:14.028144",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:37:15.849102",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:37:17.770347",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Instamart should be open all night",
+        "merge_date": "2025-12-26T13:37:19.578407",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App crashed multiple times",
+        "merge_date": "2025-12-26T13:37:21.449969",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:37:23.242464",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:37:25.092217",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:37:26.893453",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:37:28.712589",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:37:30.511850",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:37:32.345085",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App keeps crashing",
+        "merge_date": "2025-12-26T13:37:34.151541",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:37:35.941798",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps feature broken",
+        "merge_date": "2025-12-26T13:37:37.792711",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:37:39.628978",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment failed error",
+        "merge_date": "2025-12-26T13:37:42.318836",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps feature broken",
+        "merge_date": "2025-12-26T13:37:44.111498",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:37:45.971835",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:37:47.928771",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "We want instant 10 minute delivery back",
+        "merge_date": "2025-12-26T13:37:49.775140",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:37:51.836614",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment failed error",
+        "merge_date": "2025-12-26T13:37:53.678586",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:37:55.591593",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:37:57.388900",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Maps not working properly, delivery delayed",
+        "merge_date": "2025-12-26T13:37:59.243784",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:38:01.112530",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:38:02.965134",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:38:04.776229",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:38:06.623712",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:38:08.460409",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Maps feature broken",
+        "merge_date": "2025-12-26T13:38:10.293858",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:38:12.108942",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:38:13.922737",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:38:15.748859",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:38:17.592549",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment gateway not working",
+        "merge_date": "2025-12-26T13:38:19.441642",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:38:21.298961",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Payment gateway not working",
+        "merge_date": "2025-12-26T13:38:23.103481",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:38:24.972440",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps not working properly, delivery delayed",
+        "merge_date": "2025-12-26T13:38:26.756992",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:38:28.546084",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App map not working",
+        "merge_date": "2025-12-26T13:38:30.403904",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:38:33.334708",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:38:35.135557",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Payment failed error",
+        "merge_date": "2025-12-26T13:38:36.998207",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App crashed multiple times",
+        "merge_date": "2025-12-26T13:38:38.785451",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery guy was rude and didn't respond properly",
+        "merge_date": "2025-12-26T13:38:40.758801",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Please keep Instamart open 24 hours",
+        "merge_date": "2025-12-26T13:38:42.602986",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Stale food delivered",
+        "merge_date": "2025-12-26T13:38:44.434987",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:38:46.194411",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:38:48.004830",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:38:49.863925",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery guy was rude and didn't respond properly",
+        "merge_date": "2025-12-26T13:38:53.402481",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:38:55.210225",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:38:57.742508",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:38:59.819262",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App map not working",
+        "merge_date": "2025-12-26T13:39:01.607642",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Instamart should be open all night",
+        "merge_date": "2025-12-26T13:39:04.680165",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App keeps crashing",
+        "merge_date": "2025-12-26T13:39:06.463196",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Payment failed error",
+        "merge_date": "2025-12-26T13:39:08.293662",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Payment failed error",
+        "merge_date": "2025-12-26T13:39:10.149555",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App crashed multiple times",
+        "merge_date": "2025-12-26T13:39:11.970929",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:39:14.174255",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:39:16.860784",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back quick delivery option",
+        "merge_date": "2025-12-26T13:39:19.463991",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Maps feature broken",
+        "merge_date": "2025-12-26T13:39:21.673332",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:39:24.042061",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "We want instant 10 minute delivery back",
+        "merge_date": "2025-12-26T13:39:26.163972",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- App crashed multiple times",
+        "merge_date": "2025-12-26T13:39:28.125043",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery guy was rude and didn't respond properly",
+        "merge_date": "2025-12-26T13:39:30.044960",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "App map not working",
+        "merge_date": "2025-12-26T13:39:31.977282",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:39:33.850809",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Bring back 10 minute bolt delivery",
+        "merge_date": "2025-12-26T13:39:36.514501",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "- Maps feature broken",
+        "merge_date": "2025-12-26T13:39:38.464935",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Rude delivery executive",
+        "merge_date": "2025-12-26T13:39:40.204332",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food was stale when it arrived",
+        "merge_date": "2025-12-26T13:39:42.619417",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Open Instamart all night",
+        "merge_date": "2025-12-26T13:39:44.591041",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Food arrived cold and stale",
+        "merge_date": "2025-12-26T13:39:47.026299",
+        "embedding_provided": true
+      },
+      {
+        "phrasing": "Delivery partner behaved badly",
+        "merge_date": "2025-12-26T13:39:48.810263",
+        "embedding_provided": true
+      }
+    ],
+    "embedding": [
+      0.8032901848212494,
+      0.7241192785321175,
+      0.07449322122707924,
+      0.8674886578934699,
+      0.458661372510631,
+      0.509554478184966,
+      0.24626544973115516,
+      0.2048062705287862,
+      0.24941579035674644,
+      0.4106869631590765,
+      0.43426748171596485,
+      0.7181415991825412,
+      0.15373489115854044,
+      0.1924390761687974,
+      0.5417075987242786,
+      0.8203535635925336,
+      0.061099270004003836,
+      0.8185435512041185,
+      0.703850859236748,
+      0.5047913798652266,
+      0.9385945412759451,
+      0.2851457476983329,
+      0.9024178231818282,
+      0.6242724225594145,
+      0.320857806648121,
+      0.49430221843774436,
+      0.9750123157781551,
+      0.904862421590816,
+      0.24030273748039654,
+      0.5253885524774944,
+      0.5492722564704898,
+      0.9426643818124195,
+      0.7975530155823795,
+      0.793357656107194,
+      0.8371117183471376,
+      0.9000961455156483,
+      0.7772550569206799,
+      0.1794124795439791,
+      0.03066680648160358,
+      0.26472523771422385,
+      0.04408656917040554,
+      0.8008183413051311,
+      0.3627463104484945,
+      0.7525956826420697,
+      0.7180351416905774,
+      0.7993973386904611,
+      0.050588388505158566,
+      0.37284646805341237,
+      0.19619775268726658,
+      0.5598600426481295,
+      0.06368252274700426,
+      0.25996743337293626,
+      0.7670095767587872,
+      0.942177659571933,
+      0.0009205976830267693,
+      0.2843983877862153,
+      0.7091363724209068,
+      0.18882151207521491,
+      0.43404751671574004,
+      0.15246598320200844,
+      0.29822815316284945,
+      0.03384307515207974,
+      0.8442999627561001,
+      0.9494176210274211,
+      0.5695438082141817,
+      0.6916654057808117,
+      0.9419261069986924,
+      0.38845108394170735,
+      0.5508196097603404,
+      0.6476565467005805,
+      0.0693188855430632,
+      0.594121371734896,
+      0.632743995909523,
+      0.03680797182844109,
+      0.10558303772232136,
+      0.3257203765259622,
+      0.16234993354672966,
+      0.8508693392312787,
+      0.4267965505741764,
+      0.7640001143063794,
+      0.70402941290739,
+      0.8604519871085086,
+      0.1262346847930541,
+      0.8493790105146404,
+      0.6589970053562103,
+      0.5503606621215725,
+      0.6855561789501028,
+      0.6101553001312402,
+      0.8437811415893139,
+      0.21421323378109602,
+      0.8246054202618871,
+      0.5764913692991946,
+      0.5478389994334606,
+      0.135410512703231,
+      0.9604411439572732,
+      0.2432331832668294,
+      0.5278478391334729,
+      0.5607894527566873,
+      0.3382594750631396,
+      0.8924669965729513,
+      0.8233950614501154,
+      0.6703259141907488,
+      0.0699518878070593,
+      0.5551975650564261,
+      0.41881358581499084,
+      0.032260501788011986,
+      0.6901589414738787,
+      0.44083176199611185,
+      0.6297605413971253,
+      0.4160126966722909,
+      0.28277147627683574,
+      0.23185333797174834,
+      0.8195760660381542,
+      0.7347303728064598,
+      0.6103629987183988,
+      0.5406519580242399,
+      0.9609182613169654,
+      0.9289191398964171,
+      0.11601898503177288,
+      0.8560826336681219,
+      0.8107887277537632,
+      0.6510960496801522,
+      0.8489152967428456,
+      0.7815824997497408,
+      0.8729553689464117,
+      0.5442234145430132,
+      0.411941480948969,
+      0.2192250916365439,
+      0.5298404950033521,
+      0.19995794012403367,
+      0.28875970796058104,
+      0.0948817799236562,
+      0.9829120565558552,
+      0.03832957508383705,
+      0.4224065698850107,
+      0.5200568277443973,
+      0.6652333434698249,
+      0.7048327997889757,
+      0.41518550364545137,
+      0.5820295028980743,
+      0.12762905414097458,
+      0.40469367937896084,
+      0.3238537427679543,
+      0.6840818510888247,
+      0.9522997229170781,
+      0.29881896895790405,
+      0.5356826835512074,
+      0.14378944855077258,
+      0.3285630683914763,
+      0.2297075784945357,
+      0.9561463031071136,
+      0.41085004501060796,
+      0.9224286939705135,
+      0.3708499958576622,
+      0.9595854691970732,
+      0.5279632878836538,
+      0.7948391705681817,
+      0.7757562209074403,
+      0.8033698823677051,
+      0.3207174640237417,
+      0.2606596334089154,
+      0.4571768203933698,
+      0.03416602680328473,
+      0.2535936794422201,
+      0.4634310846170495,
+      0.6922568385036661,
+      0.6588533309837894,
+      0.30699170039661794,
+      0.9114758797648533,
+      0.2930690859917465,
+      0.2012338630067978,
+      0.21826899132583077,
+      0.6071810796007983,
+      0.41938547541771454,
+      0.8504724218205338,
+      0.3093605812186232,
+      0.491081453845452,
+      0.42174712491232647,
+      0.5908144704353252,
+      0.33655089164861673,
+      0.7900859958780976,
+      0.7241324281825703,
+      0.5647965246944037,
+      0.31354363003778796,
+      0.9943736980526847,
+      0.10850246429090094,
+      0.797113252427911,
+      0.8709915355333409,
+      0.7187059544709403,
+      0.13007032081066394,
+      0.4351006554184501,
+      0.7358956142831602,
+      0.06449113128398687,
+      0.20567323740828158,
+      0.03156757996435433,
+      0.6354955905660492,
+      0.3750004683604433,
+      0.808610125099645,
+      0.5585137319455528,
+      0.6913214438688111,
+      0.3592179874932282,
+      0.13948891031796307,
+      0.1900177317824382,
+      0.06774281629991386,
+      0.8190506275907813,
+      0.8127496978907631,
+      0.4767323676484506,
+      0.43866841737494966,
+      0.5603745458517583,
+      0.3828720713898578,
+      0.5389738152741315,
+      0.20397679667466662,
+      0.9958033057375102,
+      0.2812771978867743,
+      0.24343022010430504,
+      0.7228501822354304,
+      0.9052826119566834,
+      0.08868526875179716,
+      0.5578726588492843,
+      0.3454741770252818,
+      0.24024126840894988,
+      0.43984268921765135,
+      0.3680318380402673,
+      0.9765109592181989,
+      0.3244690063647204,
+      0.4919378396283106,
+      0.2840878057161623,
+      0.19376538915695685,
+      0.9502156354050509,
+      0.7546063675631239,
+      0.3335837609723391,
+      0.2961808248937765,
+      0.33460180977786746,
+      0.2164757663293726,
+      0.21437580092944541,
+      0.9153662765418349,
+      0.18588742176605566,
+      0.6128277915214251,
+      0.003137264210841928,
+      0.034751049220344776,
+      0.37117139920002307,
+      0.22174296450563058,
+      0.5049924140263351,
+      0.33906643073034404,
+      0.9247831996889844,
+      0.9539108126405049,
+      0.3658265567275193,
+      0.5515762243431515,
+      0.8088852860397753,
+      0.05467884411219481,
+      0.13217961941219736,
+      0.7039591269614944,
+      0.7551191666977941,
+      0.7996047166802209,
+      0.12126281893612123,
+      0.903084729917716,
+      0.2993436194139165,
+      0.06390782057731026,
+      0.8618675648891683,
+      0.1346624686734793,
+      0.32810656998204824,
+      0.007738274230584707,
+      0.06570678559464493,
+      0.6643874201091796,
+      0.6700561980501588,
+      0.3947839348254485,
+      0.6535639898980983,
+      0.8562719536777117,
+      0.5032443482498606,
+      0.6734332144923554,
+      0.5594774790268034,
+      0.6520513332560343,
+      0.7959504674411424,
+      0.19029790570349192,
+      0.831678439884487,
+      0.609292636214013,
+      0.8644143572063838,
+      0.6786769972177448,
+      0.25270940747635273,
+      0.5268861117817878,
+      0.5082472273304004,
+      0.019999032575754527,
+      0.18345177416326153,
+      0.65327770153805,
+      0.7579195499512476,
+      0.4467141017293861,
+      0.26838758904750215,
+      0.7704306015570348,
+      0.9627096393720282,
+      0.1719685923319102,
+      0.6735740817797379,
+      0.3968976030546938,
+      0.8996614134758969,
+      0.33097866828858913,
+      0.8263132304285666,
+      0.08865565949979692,
+      0.26293043889362133,
+      0.31748342041241673,
+      0.7442773963047172,
+      0.38762880321363147,
+      0.03797065404790512,
+      0.3967881361713821,
+      0.7937025386792952,
+      0.8753128326896435,
+      0.8053492970953187,
+      0.6550034150327291,
+      0.3264680342492875,
+      0.8928775562816618,
+      0.31458583315811584,
+      0.8571727341481603,
+      0.8689004440939088,
+      0.30582811337257465,
+      0.4412847211139238,
+      0.875027685946145,
+      0.5689592161953412,
+      0.19061243160140806,
+      0.9170837726385562,
+      0.674369304926543,
+      0.8596184172625472,
+      0.697677747615929,
+      0.7012799931725981,
+      0.8187702214161636,
+      0.9598336500531123,
+      0.0696586681129151,
+      0.47973148531484666,
+      0.5630013262517878,
+      0.49954987625615366,
+      0.9174436984264616,
+      0.09811651389931164,
+      0.5529305500181526,
+      0.19396256902473563,
+      0.5163643027498248,
+      0.5646573455011455,
+      0.21626968876690722,
+      0.6147084244839202,
+      0.8910970949604482,
+      0.9100776023518375,
+      0.6291062437313008,
+      0.1470089886950472,
+      0.44896646572484056,
+      0.9577129906823879,
+      0.8659702814791078,
+      0.4527706201975482,
+      0.5800081368272788,
+      0.39693038521546176,
+      0.8230272721500856,
+      0.054269373054969705,
+      0.15090066720092676,
+      0.6638339378023018,
+      0.32853435803104925,
+      0.1686563436201174,
+      0.7510135386150505,
+      0.8872789265703762,
+      0.22818616029819927,
+      0.7536321851804207,
+      0.17467459404427021,
+      0.5077496725712656,
+      0.7789620028509746,
+      0.06413937614674825,
+      0.6665861749654843,
+      0.8790687702105394,
+      0.21162799114640118,
+      0.9955078776592534,
+      0.38764785511229893,
+      0.6846541747585173,
+      0.6487303136540152,
+      0.62117616670203,
+      0.08589022218593478,
+      0.5642301345980425,
+      0.22311963010889235,
+      0.01162710910320941,
+      0.8886636587903374,
+      0.8564863806454018,
+      0.08812824962159671,
+      0.22657867160097434,
+      0.4165301871430912,
+      0.940222795421466,
+      0.6164920734498266,
+      0.19160510108632456,
+      0.622183250721771,
+      0.325305810825377,
+      0.238387475607446,
+      0.652272354291094,
+      0.7352962150695129
+    ],
+    "frequency": 0
+  }
+}

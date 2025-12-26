@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-26T00:00:00",
+    "review_id": "mock_20240626_1"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-26T00:00:00",
+    "review_id": "mock_20240626_2"
+  },
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-26T00:00:00",
+    "review_id": "mock_20240626_3"
+  },
+  {
+    "text": "Rude delivery executive",
+    "rating": 1,
+    "date": "2024-06-26T00:00:00",
+    "review_id": "mock_20240626_4"
+  },
+  {
+    "text": "App crashed multiple times",
+    "rating": 1,
+    "date": "2024-06-26T00:00:00",
+    "review_id": "mock_20240626_5"
+  }
+]

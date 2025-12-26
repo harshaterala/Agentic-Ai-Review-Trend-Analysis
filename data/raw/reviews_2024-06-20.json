@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Payment failed error",
+    "rating": 2,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_1"
+  },
+  {
+    "text": "Payment gateway not working",
+    "rating": 3,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_2"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_3"
+  },
+  {
+    "text": "Instamart should be open all night",
+    "rating": 4,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_4"
+  },
+  {
+    "text": "Delivery partner behaved badly",
+    "rating": 1,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_5"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_6"
+  },
+  {
+    "text": "App crashed multiple times",
+    "rating": 1,
+    "date": "2024-06-20T00:00:00",
+    "review_id": "mock_20240620_7"
+  }
+]

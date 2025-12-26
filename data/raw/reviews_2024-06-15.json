@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Order was cancelled without notice",
+    "rating": 1,
+    "date": "2024-06-15T00:00:00",
+    "review_id": "mock_20240615_1"
+  },
+  {
+    "text": "Maps feature broken",
+    "rating": 2,
+    "date": "2024-06-15T00:00:00",
+    "review_id": "mock_20240615_2"
+  },
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-15T00:00:00",
+    "review_id": "mock_20240615_3"
+  },
+  {
+    "text": "Navigation not functioning",
+    "rating": 3,
+    "date": "2024-06-15T00:00:00",
+    "review_id": "mock_20240615_4"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-15T00:00:00",
+    "review_id": "mock_20240615_5"
+  }
+]

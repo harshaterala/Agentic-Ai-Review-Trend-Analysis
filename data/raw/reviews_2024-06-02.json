@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Order was cancelled without notice",
+    "rating": 1,
+    "date": "2024-06-02T00:00:00",
+    "review_id": "mock_20240602_1"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-02T00:00:00",
+    "review_id": "mock_20240602_2"
+  },
+  {
+    "text": "Food arrived cold and stale",
+    "rating": 1,
+    "date": "2024-06-02T00:00:00",
+    "review_id": "mock_20240602_3"
+  },
+  {
+    "text": "Stale food delivered",
+    "rating": 1,
+    "date": "2024-06-02T00:00:00",
+    "review_id": "mock_20240602_4"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-02T00:00:00",
+    "review_id": "mock_20240602_5"
+  }
+]

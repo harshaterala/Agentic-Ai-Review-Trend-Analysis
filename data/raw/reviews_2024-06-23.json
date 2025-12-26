@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-23T00:00:00",
+    "review_id": "mock_20240623_1"
+  },
+  {
+    "text": "Delivery boy was unprofessional",
+    "rating": 2,
+    "date": "2024-06-23T00:00:00",
+    "review_id": "mock_20240623_2"
+  },
+  {
+    "text": "Delivery guy was rude and didn't respond properly",
+    "rating": 2,
+    "date": "2024-06-23T00:00:00",
+    "review_id": "mock_20240623_3"
+  },
+  {
+    "text": "Please keep Instamart open 24 hours",
+    "rating": 5,
+    "date": "2024-06-23T00:00:00",
+    "review_id": "mock_20240623_4"
+  },
+  {
+    "text": "App crashed multiple times",
+    "rating": 1,
+    "date": "2024-06-23T00:00:00",
+    "review_id": "mock_20240623_5"
+  },
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-23T00:00:00",
+    "review_id": "mock_20240623_6"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "text": "Delivery person was impolite",
+    "rating": 2,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_1"
+  },
+  {
+    "text": "Maps not working properly, delivery delayed",
+    "rating": 3,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_2"
+  },
+  {
+    "text": "We want instant 10 minute delivery back",
+    "rating": 4,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_3"
+  },
+  {
+    "text": "Delivery partner behaved badly",
+    "rating": 1,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_4"
+  },
+  {
+    "text": "App crashed multiple times",
+    "rating": 1,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_5"
+  },
+  {
+    "text": "Food quality is poor",
+    "rating": 2,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_6"
+  },
+  {
+    "text": "Food was stale when it arrived",
+    "rating": 1,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_7"
+  },
+  {
+    "text": "Bring back quick delivery option",
+    "rating": 5,
+    "date": "2024-06-28T00:00:00",
+    "review_id": "mock_20240628_8"
+  }
+]
